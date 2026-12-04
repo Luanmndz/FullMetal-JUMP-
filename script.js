@@ -70,7 +70,7 @@ const loop = setInterval(() => {
 }, 10);
 
 // keydown ouve cada tecla teclada do teclado
-document.addEventListener('keydown', jump);
+document.addEventListener('keydown' && 'click', jump);
 
 function carregar(){
     // pipe.classList.remove('animepipe');
@@ -81,7 +81,7 @@ function carregar(){
 
     //  
 
-    document.addEventListener('keydown', () => {
+    document.addEventListener('keydown' && 'click', () => {
         pipe.style.display = 'block';
         pipe.classList.add('animepipe');
 
