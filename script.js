@@ -70,7 +70,7 @@ const loop = setInterval(() => {
 }, 10);
 
 // keydown ouve cada tecla teclada do teclado
-document.addEventListener('keydown' && 'click', jump);
+document.addEventListener('keydown', jump);
 
 function carregar(){
     // pipe.classList.remove('animepipe');
@@ -82,6 +82,45 @@ function carregar(){
     //  
 
     document.addEventListener('keydown' && 'click', () => {
+        pipe.style.display = 'block';
+        pipe.classList.add('animepipe');
+
+        nuvem.style.display = 'block';
+        nuvem.classList.add('animenuvem');
+
+        edward.style.display = 'block';
+
+        inicio.style.display = 'none';
+
+       
+    });
+
+}
+document.addEventListener('click', jump);
+
+function carregar(){
+    // pipe.classList.remove('animepipe');
+    // pipe.style.display = 'none';
+
+    // nuvem.classList.remove('animenuvem');
+    // nuvem.style.display = 'none';
+
+    //  
+
+    document.addEventListener('keydown', () => {
+        pipe.style.display = 'block';
+        pipe.classList.add('animepipe');
+
+        nuvem.style.display = 'block';
+        nuvem.classList.add('animenuvem');
+
+        edward.style.display = 'block';
+
+        inicio.style.display = 'none';
+
+       
+    });
+    document.addEventListener('click', () => {
         pipe.style.display = 'block';
         pipe.classList.add('animepipe');
 
